@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+
+*{
+    font-family: "Inter", sans-serif;
+}
+
+
+/* Hide scrollbar but keep scrolling enabled */
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+
+

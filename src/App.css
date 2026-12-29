@@ -1,0 +1,18 @@
+
+/* Civycle Initial Loading Animation */
+
+@keyframes civycle-loading {
+
+    0% {
+        transform: translateX(-120%);
+    }
+
+    100% {
+        transform: translateX(280%);
+    }
+
+}
+
+.civycle-loading-progress {
+    animation: civycle-loading 1.4s ease-in-out infinite;
+}
